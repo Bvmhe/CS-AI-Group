@@ -119,7 +119,7 @@ sit 1 {'sit': 0.75, 'bark': -0.5, 'roll': 0.0}
 
 ## 1.5 Key terms
 
-A complete glossary is at the end of this module (see [Glossary](#glossary-all-sections)). Some terms (policy, return) are fully explained in Section 2, so treat this as a first look.
+A complete glossary is at the end of this module (see [Glossary](../../../../Main/study-guide/Chapter-03/03-Behaviourist-AI-and-Reinforcement-Learning.md#glossary-all-sections)). Some terms (policy, return) are fully explained in Section 2, so treat this as a first look.
 
 | Term | Definition |
 |---|---|

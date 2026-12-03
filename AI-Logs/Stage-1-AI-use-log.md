@@ -11,7 +11,6 @@ This document records how our team used AI tools during Stage 1 of the project. 
 3. [Research & Case Study Development](#3-research--case-study-development)
 4. [Content Structuring & Learning Materials](#4-content-structuring--learning-materials)
 5. [Team Documentation & Role Alignment](#5-team-documentation--role-alignment)
-6. [Responsible Use Statement](#6-responsible-use-statement)
 ---
  
 ## 1. Scope Refinement & Pedagogy Evaluation

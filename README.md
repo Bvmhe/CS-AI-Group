@@ -8,7 +8,7 @@
 
 Beginner-friendly learning materials that explain what makes modern AI work underneath the software: the **chips** that compute, the **networks** that carry data, the **reward-driven learning** behind behaviourist AI, the **sensors** that perceive the world, and how all of these are **integrated and optimised** at scale.
 
-> **Start here:** [`Main/00-Module-Overview.md`](Main/00-Module-Overview.md). It describes the intended learners, prerequisites, learning outcomes and reading order.
+> **Start here:** [`Main/study-guide/00-Module-Overview.md`](Main/study-guide/00-Module-Overview.md). It describes the intended learners, prerequisites, learning outcomes and reading order.
 > **Prefer one file?** Read the PDF copy: [`Main/FengweiFriedRice_Stage3_FinalMarkdown.pdf`](Main/FengweiFriedRice_Stage3_FinalMarkdown.pdf).
 
 ---
@@ -41,12 +41,12 @@ Beginner-friendly learning materials that explain what makes modern AI work unde
 
 ## Recommended reading order
 
-1. [`Main/00-Module-Overview.md`](Main/00-Module-Overview.md): start page
-2. [Module 01: AI Hardware Architecture](Main/Chapter-01/01-AI-Hardware-Architecture.md)
-3. [Module 02: Computer Networks & AI Infrastructure](Main/Chapter-02/02-Computer-Networks-and-AI-Infrastructure.md)
-4. [Module 03: Behaviourist AI & Reinforcement Learning](Main/Chapter-03/03-Behaviourist-AI-and-Reinforcement-Learning.md)
-5. [Module 04: AI Sensors & Intelligent Systems](Main/Chapter-04/04-AI-Sensors-and-Intelligent-Systems.md)
-6. [Module 05: AI System Integration & Optimization](Main/Chapter-05/05-AI-System-Integration-and-Optimization.md)
+1. [`Main/study-guide/00-Module-Overview.md`](Main/study-guide/00-Module-Overview.md): start page
+2. [Module 01: AI Hardware Architecture](Main/study-guide/Chapter-01/01-AI-Hardware-Architecture.md)
+3. [Module 02: Computer Networks & AI Infrastructure](Main/study-guide/Chapter-02/02-Computer-Networks-and-AI-Infrastructure.md)
+4. [Module 03: Behaviourist AI & Reinforcement Learning](Main/study-guide/Chapter-03/03-Behaviourist-AI-and-Reinforcement-Learning.md)
+5. [Module 04: AI Sensors & Intelligent Systems](Main/study-guide/Chapter-04/04-AI-Sensors-and-Intelligent-Systems.md)
+6. [Module 05: AI System Integration & Optimization](Main/study-guide/Chapter-05/05-AI-System-Integration-and-Optimization.md)
 
 Each chapter has five sections (four topics and a case study), then a glossary, an answer key with explanations, references and photo credits.
 
@@ -55,27 +55,28 @@ Each chapter has five sections (four topics and a case study), then a glossary, 
 ```text
 CS-AI-Group/
 ├── README.md                  ← you are here
-├── Main/                      ← FINAL MARKDOWN CONTENT (the source)
-│   ├── 00-Module-Overview.md  ← start page
-│   ├── Chapter-01 … Chapter-05/   one chapter file each + assets/ (diagrams, photos/)
-│   └── FengweiFriedRice_Stage3_FinalMarkdown.pdf   ← readable PDF copy of all of the above
-├── Stage3-Final/              ← final learning resources built from the Markdown
-│   ├── FengweiFriedRice_Stage3_FinalStudyGuide.pdf
-│   ├── FengweiFriedRice_Stage3_FinalTestBank.docx / .pdf
-│   ├── Improvement_Summary.docx / .pdf   (Study Guide & Test Bank revisions)
-│   ├── Photo_Credits.txt
-│   ├── Supplements/           ← three offline HTML games + setup README + fallback screenshots
-│   └── tools/                 ← scripts used to build the guide, test bank and ZIP
-├── docs/
-│   ├── resource-mapping.md    ← where each Markdown topic is used in the guide, test bank, slides and videos
-│   ├── FengweiFriedRice_Stage3_Final_Submission_Report.pdf / .docx   ← Stage 3 report (public copy, without student IDs)
-│   ├── planning/              ← project plan, task list, Stage 1 outline (kept as a record)
-│   └── history/               ← Stage 1 resubmission report
-├── Quality-&-Reviews/         ← content review drafts for each chapter + quality standards
+├── Main/
+│   ├── project-plan.md, module-outline.md, master-task-list.md, resource-mapping.md   ← planning files
+│   ├── FengweiFriedRice_Stage3_FinalMarkdown.pdf   ← readable PDF copy of the chapters (28 November build)
+│   └── study-guide/           ← FINAL MARKDOWN CONTENT (the source)
+│       ├── 00-Module-Overview.md  ← start page
+│       ├── Final-Content.md       ← the overview and all five chapters in one file
+│       ├── Chapter-01 … Chapter-05/   one chapter file each + assets/ (diagrams, photos/)
+│       └── Stage3-Final/          ← final learning resources built from the Markdown
+│           ├── FengweiFriedRice_Stage3_FinalStudyGuide.pdf
+│           ├── FengweiFriedRice_Stage3_FinalTestBank.docx / .pdf
+│           ├── FengweiFriedRice_Stage3_FinalPPT.pptx
+│           ├── Improvement_Summary.docx / .pdf   (Study Guide & Test Bank revisions)
+│           ├── Photo_Credits.txt
+│           ├── Supplements/       ← three offline HTML games + setup README + fallback screenshots
+│           └── tools/             ← scripts used to build the guide, test bank and ZIP
+├── Videos/                    ← the three final video tutorials (Modules 01–03)
+├── Project Report/            ← final project report
+├── Review/                    ← peer reviews received and the improvement record
+├── Quality-&-Reviews/         ← quality standards and the team's review reports
+├── docs/                      ← Stage 3 submission report, earlier planning files, Stage 1 resubmission report
 ├── AI-Logs/                   ← AI-use logs for Stages 1, 2 and 3
-├── Study-Guide/               ← source files of the Study Guide (page scripts, diagrams, artwork) and the Stage 2 PDF
-├── Test-Bank/                 ← Stage 2 Test Bank (superseded by Stage3-Final/)
-├── Diner-Game/                ← Diner World Tour study game (preview)
+├── Archive/                   ← Stage 1 and Stage 2 versions, kept as a record
 └── tools/                     ← build_pdf.py and the two JavaScript libraries it uses
 ```
 
@@ -86,9 +87,10 @@ CS-AI-Group/
 | Markdown chapters | Read on GitHub, or open in any Markdown viewer (for example VS Code's preview). Images use relative paths and work offline. Diagrams are written in Mermaid; GitHub and VS Code draw them automatically. |
 | PDF copy | Open `Main/FengweiFriedRice_Stage3_FinalMarkdown.pdf` in any PDF reader. |
 | Rebuild the PDF | Run `python tools/build_pdf.py` from the repository root on Windows with Microsoft Edge installed. No internet is needed. |
-| Study Guide, Test Bank | Open the PDF or Word files in `Stage3-Final/`. |
-| Games | Double-click an HTML file in `Stage3-Final/Supplements/`; it opens in a browser and works offline. See `Stage3-Final/Supplements/README.md`. |
-| PPT slides and video tutorials | Submitted under their own assignments; large video files are not stored in GitHub. See `docs/resource-mapping.md`. |
+| Study Guide, Test Bank | Open the PDF or Word files in `Main/study-guide/Stage3-Final/`. |
+| Games | Double-click an HTML file in `Main/study-guide/Stage3-Final/Supplements/`; it opens in a browser and works offline. See `Main/study-guide/Stage3-Final/Supplements/README.md`. |
+| PPT slides | Open `Main/study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalPPT.pptx` in PowerPoint; every slide has speaker notes. |
+| Video tutorials | Download the MP4 files in `Videos/` (94–99 MB each). `Main/resource-mapping.md` shows which topics each video covers. |
 
 ## Final version
 

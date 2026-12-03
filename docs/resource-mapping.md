@@ -2,7 +2,9 @@
 
 Team Fengwei Fried Rice · Hardware, Networks & Behaviourist AI · updated 28 November 2026
 
-This table shows where each topic of the final Markdown content (`Main/`) is used in the team's other learning resources. The Markdown is the checked source; the resources present the same ideas in their own way.
+> **Note (December 2026):** the current version of this file is [`Main/resource-mapping.md`](../Main/resource-mapping.md). This copy is kept as a record of the 28 November submission; only its file locations and the slide count were corrected.
+
+This table shows where each topic of the final Markdown content (`Main/study-guide/`) is used in the team's other learning resources. The Markdown is the checked source; the resources present the same ideas in their own way.
 
 **How the numbering lines up.** "Recipe 0X §X.Y" in the Study Guide, Test Bank and slide notes is the same topic as "Module 0X, Section Y" in the Markdown. For example, Recipe 01 §1.3 (Amdahl's law) is Module 01, Section 3.
 
@@ -10,11 +12,11 @@ This table shows where each topic of the final Markdown content (`Main/`) is use
 
 | Resource | File / location | Submitted under |
 |---|---|---|
-| Markdown content (source) | `Main/00-Module-Overview.md`, `Main/Chapter-01…05/`; PDF copy `Main/FengweiFriedRice_Stage3_FinalMarkdown.pdf` | This assignment (Final Markdown & Repository) |
-| Final Study Guide (168 pages) | `Stage3-Final/FengweiFriedRice_Stage3_FinalStudyGuide.pdf` | Study Guide and Test Bank assignment |
-| Final Test Bank (60 questions) | `Stage3-Final/FengweiFriedRice_Stage3_FinalTestBank.docx` / `.pdf`; game version `Stage3-Final/Supplements/Mamas_Quiz_Kitchen.html` | Study Guide and Test Bank assignment |
-| PPT slides (171 slides with speaker notes) | `FengweiFriedRice_Stage2_PPT_V1_with_notes.pptx` (final version; the file name was kept from Stage 2) | PPT Slides assignment |
-| Video tutorials | Recorded by the team (Video Lead 李秀春); large video files are not stored in GitHub | Video Tutorials assignment |
+| Markdown content (source) | `Main/study-guide/00-Module-Overview.md`, `Main/study-guide/Chapter-01…05/`; PDF copy `Main/FengweiFriedRice_Stage3_FinalMarkdown.pdf` | This assignment (Final Markdown & Repository) |
+| Final Study Guide (168 pages) | `Main/study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalStudyGuide.pdf` | Study Guide and Test Bank assignment |
+| Final Test Bank (60 questions) | `Main/study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalTestBank.docx` / `.pdf`; game version `Main/study-guide/Stage3-Final/Supplements/Mamas_Quiz_Kitchen.html` | Study Guide and Test Bank assignment |
+| PPT slides (170 slides with speaker notes) | `Main/study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalPPT.pptx` | PPT Slides assignment |
+| Video tutorials | Recorded by the team (Video Lead 李秀春); compressed copies in `Videos/` | Video Tutorials assignment |
 | Curated external videos | 16 YouTube videos listed on the "Watch & Learn" pages of each Recipe in the Study Guide | Part of the Study Guide |
 
 **Legend:** — = not selected for that medium (covered in the Markdown and Study Guide only) · TB Q = Test Bank question numbers · slides = slide numbers whose speaker notes reference that section.
@@ -76,4 +78,4 @@ This table shows where each topic of the final Markdown content (`Main/`) is use
 - **Slides** ranges come from the "Reference: Study Guide … Recipe 0X §X.Y" line in the speaker notes. Ranges overlap where a slide revisits an earlier section.
 - **Consistency check (28 Nov 2026):** 14 worked answers in the slide notes were compared with the Markdown and all agree, for example: systolic array y = [17, 39]; Amdahl p = 0.9, N = 100 → 9.2× (ceiling 10×); corridor values 1.0 / 0.9 / 0.81 / 0.729; Q-learning target 1.45; ε-greedy 0.77; robot-dog policy 23,680 MACs; latency budgets 140 / 56 / 36 ms.
 - **Known difference:** the slide speaker notes still say "Study Guide V1.0" in their reference lines. The topics and answers they point to are unchanged in the Final Study Guide.
-- **Team video tutorials:** the per-section list of the team's own recorded videos is held in the Video Tutorials submission. The "Videos" column above lists the 16 curated external videos on the Study Guide's Watch & Learn pages, matched by the section each video's description refers to (from `Study-Guide/content/vids.py`).
+- **Team video tutorials:** the per-section list of the team's own recorded videos is held in the Video Tutorials submission. The "Videos" column above lists the 16 curated external videos on the Study Guide's Watch & Learn pages, matched by the section each video's description refers to (from `Archive/Stage 2/Study Guide Source/content/vids.py`).

@@ -177,7 +177,7 @@ flowchart LR
 
 ## 1.6 Key Terms
 
-A complete glossary is at the end of this module (see [Glossary](#glossary-all-sections)). Some terms (round-trip time, bandwidth-delay product) are explained in full in later sections, so treat this as a first look.
+A complete glossary is at the end of this module (see [Glossary](../../../../Main/study-guide/Chapter-02/02-Computer-Networks-and-AI-Infrastructure.md#glossary-all-sections)). Some terms (round-trip time, bandwidth-delay product) are explained in full in later sections, so treat this as a first look.
 
 **Table 1.5.** Key terms for Section 1.
 
