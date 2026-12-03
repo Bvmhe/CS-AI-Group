@@ -4,7 +4,7 @@ Usage (from the repository root):
     python tools/build_pdf.py
 
 What it does:
-  1. Reads Main/00-Module-Overview.md and the five chapter files, in reading order.
+  1. Reads the module overview and the five chapter files in Main/study-guide/, in reading order.
   2. Writes tools/build/module.html, which renders the Markdown in the browser with
      marked.js and draws the Mermaid diagrams with mermaid.js (both in tools/vendor/,
      MIT licence, from the official npm packages via jsDelivr).
@@ -20,12 +20,12 @@ MAIN = ROOT / "Main"
 OUT_PDF = MAIN / "FengweiFriedRice_Stage3_FinalMarkdown.pdf"
 BUILD = ROOT / "tools" / "build"
 CHAPTERS = [
-    ("c0", "00-Module-Overview.md"),
-    ("c1", "Chapter-01/01-AI-Hardware-Architecture.md"),
-    ("c2", "Chapter-02/02-Computer-Networks-and-AI-Infrastructure.md"),
-    ("c3", "Chapter-03/03-Behaviourist-AI-and-Reinforcement-Learning.md"),
-    ("c4", "Chapter-04/04-AI-Sensors-and-Intelligent-Systems.md"),
-    ("c5", "Chapter-05/05-AI-System-Integration-and-Optimization.md"),
+    ("c0", "study-guide/00-Module-Overview.md" if (MAIN / "study-guide/00-Module-Overview.md").exists() else "00-Module-Overview.md"),
+    ("c1", "study-guide/Chapter-01/01-AI-Hardware-Architecture.md"),
+    ("c2", "study-guide/Chapter-02/02-Computer-Networks-and-AI-Infrastructure.md"),
+    ("c3", "study-guide/Chapter-03/03-Behaviourist-AI-and-Reinforcement-Learning.md"),
+    ("c4", "study-guide/Chapter-04/04-AI-Sensors-and-Intelligent-Systems.md"),
+    ("c5", "study-guide/Chapter-05/05-AI-System-Integration-and-Optimization.md"),
 ]
 EDGE = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
         r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"]
@@ -103,7 +103,7 @@ for (const d of DOCS) {
   r.link = function({href, title, tokens}) {
     const inner = this.parser.parseInline(tokens);
     if (href.startsWith('#')) href = '#' + d.id + '-' + href.slice(1);
-    else { const m = href.match(/^(?:\.\/)?(Chapter-0\d\/[^#]+\.md|\.\.\/Chapter-0\d\/[^#]+\.md)$/);
+    else { const m = href.match(/^(?:\.\/)?(?:study-guide\/)?(Chapter-0\d\/[^#]+\.md|\.\.\/Chapter-0\d\/[^#]+\.md)$/);
            if (m) { const n = m[1].match(/Chapter-0(\d)/)[1]; href = '#c' + n + '-top'; } }
     return `<a href="${href}">${inner}</a>`;
   };
