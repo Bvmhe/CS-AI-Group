@@ -4,7 +4,7 @@
 
 # Hardware, Networks & Behaviourist AI
 
-**Team Fengwei Fried Rice · Introduction to Artificial Intelligence · Final version (Stage 3), 28 November 2026**
+**Team Fengwei Fried Rice · Introduction to Artificial Intelligence · Final version (Stage 3), repository updated 4 December 2026**
 
 Beginner-friendly learning materials that explain what makes modern AI work underneath the software: the **chips** that compute, the **networks** that carry data, the **reward-driven learning** behind behaviourist AI, the **sensors** that perceive the world, and how all of these are **integrated and optimised** at scale.
 
@@ -74,7 +74,7 @@ CS-AI-Group/
 ├── Project Report/            ← final project report
 ├── Review/                    ← peer reviews received and the improvement record
 ├── Quality-&-Reviews/         ← quality standards and the team's review reports
-├── docs/                      ← Stage 3 submission report, earlier planning files, Stage 1 resubmission report
+├── docs/                      ← Stage 3 submission and resubmission reports, earlier planning files, Stage 1 resubmission report
 ├── AI-Logs/                   ← AI-use logs for Stages 1, 2 and 3
 ├── Archive/                   ← Stage 1 and Stage 2 versions, kept as a record
 └── tools/                     ← build_pdf.py and the two JavaScript libraries it uses
@@ -94,8 +94,9 @@ CS-AI-Group/
 
 ## Final version
 
-- **Version:** Final (Stage 3), 28 November 2026, branch `main`, Git tag `stage3-final`.
+- **Version:** Final (Stage 3), branch `main`, updated 4 December 2026. The Git tag `stage3-final` marks the 28 November submission.
 - **Content:** 5 chapters, 25 sections, 129 Mermaid diagrams, 19 images (15 real-world photos from Wikimedia Commons), 5 answer keys.
+- **Resubmission:** what changed after 28 November is in the [Resubmission Report](docs/FengweiFriedRice_Stage3_Resubmission_Report.pdf).
 - **Change history:** every revision since Stage 1 is visible in the commit history. The Stage 3 changes to the Markdown are listed in the [Final Submission Report](docs/FengweiFriedRice_Stage3_Final_Submission_Report.pdf) ([Word](docs/FengweiFriedRice_Stage3_Final_Submission_Report.docx)) and in `AI-Logs/Stage-3-AI-use-log.md`.
 
 ## Known limitations
@@ -104,3 +105,5 @@ CS-AI-Group/
 - The PDF is generated from the Markdown, so its layout is simple: it is a readable copy, not a designed book. The designed version is the Final Study Guide.
 - The slide speaker notes still say "Study Guide V1.0" in their reference lines; the topics and answers they point to are unchanged.
 - Videos linked in the Study Guide are on YouTube, which may not open in mainland China; the guide gives a text alternative for each one.
+- Modules 04 and 05 have no team video.
+- Open points from the peer reviews are listed in [`Review/improvement.md`](Review/improvement.md).

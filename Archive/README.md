@@ -4,5 +4,5 @@ Older material from Stage 1 and Stage 2, kept as a record of how the project dev
 
 | Folder | What is inside |
 |---|---|
-| `Stage 1/Quality and Review/` | Review drafts for Chapter 1 |
-| `Stage 2/Quality and Review/` | Review drafts for Chapters 2 to 5 |
+| [Stage 1](Stage%201/) | AI-use log and review drafts for Chapter 1 |
+| [Stage 2](Stage%202/) | Study Guide and Test Bank, slides, mini lecture video, games, AI-use log, Study Guide source and review drafts for Chapters 2 to 5 |
