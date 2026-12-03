@@ -70,7 +70,6 @@ CS-AI-Group/
 │           ├── Photo_Credits.txt
 │           ├── Supplements/       ← three offline HTML games + setup README + fallback screenshots
 │           └── tools/             ← scripts used to build the guide, test bank and ZIP
-├── Videos/                    ← the three final video tutorials (Modules 01–03)
 ├── Project Report/            ← final project report
 ├── Review/                    ← peer reviews received and the improvement record
 ├── Quality-&-Reviews/         ← quality standards and the team's review reports
@@ -90,7 +89,7 @@ CS-AI-Group/
 | Study Guide, Test Bank | Open the PDF or Word files in `Main/study-guide/Stage3-Final/`. |
 | Games | Double-click an HTML file in `Main/study-guide/Stage3-Final/Supplements/`; it opens in a browser and works offline. See `Main/study-guide/Stage3-Final/Supplements/README.md`. |
 | PPT slides | Open `Main/study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalPPT.pptx` in PowerPoint; every slide has speaker notes. |
-| Video tutorials | Download the MP4 files in `Videos/` (94–99 MB each). `Main/resource-mapping.md` shows which topics each video covers. |
+| Video tutorials | Not in the current version because of the submission size limit. The three videos can still be downloaded from an [earlier version of this repository](https://github.com/Bvmhe/CS-AI-Group/tree/44eeea9ecc5a6b5d70b45c00f18aab305201b202/Videos). `Main/resource-mapping.md` shows which topics each video covers. |
 
 ## Final version
 

@@ -14,9 +14,9 @@ This page shows where each topic appears in our learning resources. "Recipe 01 Â
 | Final Test Bank (60 questions) | [Word](study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalTestBank.docx) Â· [PDF](study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalTestBank.pdf) |
 | Final PPT (170 slides with notes) | [PPTX](study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalPPT.pptx) |
 | Games | [`Supplements/`](study-guide/Stage3-Final/Supplements/) |
-| Video 01: Hardware (15:33) | [MP4](../Videos/FengweiFriedRice_FinalVideo01_Hardware.mp4) |
-| Video 02: Networks (14:47) | [MP4](../Videos/FengweiFriedRice_FinalVideo02_Networks.mp4) |
-| Video 03: Behaviourist AI (15:22) | [MP4](../Videos/FengweiFriedRice_FinalVideo03_BehaviouristAI.mp4) |
+| Video 01: Hardware (15:33) | [MP4](https://github.com/Bvmhe/CS-AI-Group/blob/44eeea9ecc5a6b5d70b45c00f18aab305201b202/Videos/FengweiFriedRice_FinalVideo01_Hardware.mp4) |
+| Video 02: Networks (14:47) | [MP4](https://github.com/Bvmhe/CS-AI-Group/blob/44eeea9ecc5a6b5d70b45c00f18aab305201b202/Videos/FengweiFriedRice_FinalVideo02_Networks.mp4) |
+| Video 03: Behaviourist AI (15:22) | [MP4](https://github.com/Bvmhe/CS-AI-Group/blob/44eeea9ecc5a6b5d70b45c00f18aab305201b202/Videos/FengweiFriedRice_FinalVideo03_BehaviouristAI.mp4) |
 
 Our team videos cover Modules 01 to 03. For Modules 04 and 05, the Study Guide lists external videos on pages 116 and 142.
 

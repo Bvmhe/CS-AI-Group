@@ -40,8 +40,8 @@ The tasks for each stage are in the [Master Task List](master-task-list.md).
 | Study Guide | Follows the module order, with activities and a glossary | [Final Study Guide](study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalStudyGuide.pdf), 168 pages |
 | Test Bank | Multiple choice, short answer and scenario questions with explanations | [Final Test Bank](study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalTestBank.pdf), 60 questions: 25 true/false, 25 multiple choice and 10 open |
 | PPT | A short, focused deck with one main idea per slide | [Final PPT](study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalPPT.pptx), 170 slides with notes; longer than planned |
-| Video tutorials | Four topics: hardware, networks, reinforcement learning and sensors | [Three videos](../Videos/): hardware, networks and behaviourist AI; no sensors video |
-| Live mini lecture | Cloud versus edge computing for AI systems | [Recording](../Archive/Stage%202/Live%20Mini%20Lecture/) |
+| Video tutorials | Four topics: hardware, networks, reinforcement learning and sensors | [Three videos](https://github.com/Bvmhe/CS-AI-Group/tree/44eeea9ecc5a6b5d70b45c00f18aab305201b202/Videos): hardware, networks and behaviourist AI; no sensors video |
+| Live mini lecture | Cloud versus edge computing for AI systems | [Recording](https://github.com/Bvmhe/CS-AI-Group/tree/44eeea9ecc5a6b5d70b45c00f18aab305201b202/Archive/Stage%202/Live%20Mini%20Lecture/) |
 | Extra learning games | Not planned in Stage 1 | [Three offline games](study-guide/Stage3-Final/Supplements/) |
 
 All resources share the same topics. The [Resource Mapping](resource-mapping.md) shows where each topic appears.

@@ -16,7 +16,7 @@ This table shows where each topic of the final Markdown content (`Main/study-gui
 | Final Study Guide (168 pages) | `Main/study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalStudyGuide.pdf` | Study Guide and Test Bank assignment |
 | Final Test Bank (60 questions) | `Main/study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalTestBank.docx` / `.pdf`; game version `Main/study-guide/Stage3-Final/Supplements/Mamas_Quiz_Kitchen.html` | Study Guide and Test Bank assignment |
 | PPT slides (170 slides with speaker notes) | `Main/study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalPPT.pptx` | PPT Slides assignment |
-| Video tutorials | Recorded by the team (Video Lead 李秀春); files in `Videos/` | Video Tutorials assignment |
+| Video tutorials | Recorded by the team (Video Lead 李秀春); large video files are not stored in the current version ([earlier version](https://github.com/Bvmhe/CS-AI-Group/tree/44eeea9ecc5a6b5d70b45c00f18aab305201b202/Videos)) | Video Tutorials assignment |
 | Curated external videos | 16 YouTube videos listed on the "Watch & Learn" pages of each Recipe in the Study Guide | Part of the Study Guide |
 
 **Legend:** — = not selected for that medium (covered in the Markdown and Study Guide only) · TB Q = Test Bank question numbers · slides = slide numbers whose speaker notes reference that section.
