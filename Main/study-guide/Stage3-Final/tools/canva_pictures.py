@@ -3,7 +3,7 @@ import io, os
 import pymupdf
 from PIL import Image
 
-BASE = r'C:\Projects\CS-AI-Group\Stage3-Final'
+BASE = r'C:\Projects\CS-AI-Group\Main\study-guide\Stage3-Final'
 SRC = BASE + r'\FengweiFriedRice_Stage3_FinalStudyGuide.pdf'
 OUT = BASE + r'\For-Canva-Final'
 PARTS = [('Part0_Front', 1, 5), ('Part1_Recipe01', 6, 35), ('Part2_Recipe02', 36, 64), ('Part3_Recipe03', 65, 90),

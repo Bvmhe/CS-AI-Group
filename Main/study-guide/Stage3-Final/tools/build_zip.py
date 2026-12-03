@@ -1,7 +1,7 @@
 """Assemble and zip the Stage 3 Final package, then verify the ZIP from a clean extract."""
 import json, os, shutil, zipfile
 
-BASE = r'C:\Projects\CS-AI-Group\Stage3-Final'
+BASE = r'C:\Projects\CS-AI-Group\Main\study-guide\Stage3-Final'
 NAME = 'FengweiFriedRice_Stage3_FinalStudyGuide_TestBank'
 STAGE = os.path.join(BASE, 'ZIP-staging', NAME)
 ZIP = os.path.join(BASE, NAME + '.zip')

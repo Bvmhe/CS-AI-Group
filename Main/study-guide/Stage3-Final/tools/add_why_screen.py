@@ -6,7 +6,7 @@ from a floating button.
 """
 import os, shutil
 
-SUP = r'C:\Projects\CS-AI-Group\Stage3-Final\Supplements'
+SUP = r'C:\Projects\CS-AI-Group\Main\study-guide\Stage3-Final\Supplements'
 V1 = os.path.join(SUP, '_v1')
 
 CSS = """

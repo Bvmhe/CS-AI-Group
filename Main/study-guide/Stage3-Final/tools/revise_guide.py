@@ -1,7 +1,7 @@
 """Build the Stage 3 final Study Guide from the V1.0 PDF.
 
-Reads  Stage3-Final/V1-from-GitHub/Fengwei_Study_Guide_HD_FULL.pdf (never modified)
-Writes Stage3-Final/FengweiFriedRice_Stage3_FinalStudyGuide.pdf
+Reads  Main/study-guide/Stage3-Final/V1-from-GitHub/Fengwei_Study_Guide_HD_FULL.pdf (never modified)
+Writes Main/study-guide/Stage3-Final/FengweiFriedRice_Stage3_FinalStudyGuide.pdf
 
 Changes (from the Stage 3 planner + teacher feedback):
   * real-world photos on hardware / sensor pages (teacher: "add images, e.g. a CPU image")

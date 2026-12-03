@@ -1566,7 +1566,7 @@ Without copying between CPU, GPU and NPU, fewer off-chip memory accesses are nee
 
 ## Photo credits
 
-All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Stage3-Final/Photo_Credits.txt`).
+All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Main/study-guide/Stage3-Final/Photo_Credits.txt`).
 
 - *Intel CPU Core i7 6700K Skylake top.jpg*. Eric Gaba (Sting), CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Intel_CPU_Core_i7_6700K_Skylake_top.jpg> (file: `assets/photos/cpu-intel-core-i7-6700k.jpg`)
 - *MSI GeForce RTX 3070 VENTUS 3X OC.jpg*. TheStriker, CC BY 4.0. <https://commons.wikimedia.org/wiki/File:MSI_GeForce_RTX_3070_VENTUS_3X_OC.jpg> (file: `assets/photos/gpu-msi-geforce-rtx-3070.jpg`)

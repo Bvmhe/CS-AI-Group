@@ -1571,7 +1571,7 @@ All web sources were accessed in early November 2026.
 
 ## Photo credits
 
-All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Stage3-Final/Photo_Credits.txt`).
+All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Main/study-guide/Stage3-Final/Photo_Credits.txt`).
 
 - *Renault front camera.jpg*. Boevaya mashina, CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Renault_front_camera.jpg> (file: `assets/photos/car-front-camera.jpg`)
 - *Velodyne High-Def LIDAR.jpg*. Steve Jurvetson, CC BY 2.0. <https://commons.wikimedia.org/wiki/File:Velodyne_High-Def_LIDAR.jpg> (file: `assets/photos/velodyne-lidar.jpg`)

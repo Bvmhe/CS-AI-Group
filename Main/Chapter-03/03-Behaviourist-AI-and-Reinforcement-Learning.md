@@ -1119,6 +1119,6 @@ Benefit: the policy becomes robust to differences between the simulator and real
 
 ## Photo credits
 
-All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Stage3-Final/Photo_Credits.txt`).
+All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Main/study-guide/Stage3-Final/Photo_Credits.txt`).
 
 - *ANYmal ARCHE 2019 1.jpg*. Auledas, CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:ANYmal_ARCHE_2019_1.jpg> (file: `assets/photos/anymal-robot-dog.jpg`)

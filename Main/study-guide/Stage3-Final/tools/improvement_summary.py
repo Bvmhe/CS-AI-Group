@@ -11,7 +11,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
-BASE = r'C:\Projects\CS-AI-Group\Stage3-Final'
+BASE = r'C:\Projects\CS-AI-Group\Main\study-guide\Stage3-Final'
 V1 = BASE + r'\V1-from-GitHub\Fengwei_Study_Guide_HD_FULL.pdf'
 FINAL = BASE + r'\FengweiFriedRice_Stage3_FinalStudyGuide.pdf'
 IMG = BASE + r'\summary_img'

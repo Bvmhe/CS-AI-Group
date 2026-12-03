@@ -1310,7 +1310,7 @@ Benefit: the slice's capacity and latency are reserved and isolated from other t
 
 ## Photo credits
 
-All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Stage3-Final/Photo_Credits.txt`).
+All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Main/study-guide/Stage3-Final/Photo_Credits.txt`).
 
 - *BalticServers data center.jpg*. BalticServers.com, CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg> (file: `assets/photos/data-centre-balticservers.jpg`)
 - *Antennes 5G o2 Munich.jpg*. Yumikember, CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Antennes_5G_o2_Munich.jpg> (file: `assets/photos/5g-antennas-munich.jpg`)

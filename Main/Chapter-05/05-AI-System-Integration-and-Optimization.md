@@ -899,6 +899,6 @@ The lesson of the TPU case study is that **AI performance is a property of syste
 
 ## Photo credits
 
-All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Stage3-Final/Photo_Credits.txt`).
+All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Main/study-guide/Stage3-Final/Photo_Credits.txt`).
 
 - *TPU v4.png*. Norman P. Jouppi et al., CC BY 4.0. <https://commons.wikimedia.org/wiki/File:TPU_v4.png> (file: `assets/photos/tpu-v4-pod.jpg`)

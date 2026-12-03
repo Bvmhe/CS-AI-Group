@@ -6,7 +6,7 @@ Q49 section reference 5.4 -> 5.1 (MFU is taught in 5.1). Everything else is kept
 import io, re, zipfile
 from PIL import Image, ImageDraw, ImageFont
 
-BASE = r'C:\Projects\CS-AI-Group\Stage3-Final'
+BASE = r'C:\Projects\CS-AI-Group\Main\study-guide\Stage3-Final'
 SRC = BASE + r'\V1-from-GitHub\FengweiFriedRice_Stage2_TestBank_Paper.docx'
 OUT = BASE + r'\FengweiFriedRice_Stage3_FinalTestBank.docx'
 FONT = BASE + r'\tools\FredokaBold.ttf'
