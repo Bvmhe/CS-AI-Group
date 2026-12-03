@@ -79,4 +79,4 @@ This Markdown is the shared, checked source for the team's three learning resour
 - **PPT slides**: for classroom teaching, with speaker notes and expected answers.
 - **Video tutorials**: short explanations and demonstrations.
 
-The full resource mapping, showing where each topic is used, is in the Final Submission Report and in [`docs/resource-mapping.md`](../docs/resource-mapping.md).
+The full resource mapping, showing where each topic is used, is in the Final Submission Report and in [`resource-mapping.md`](../resource-mapping.md).

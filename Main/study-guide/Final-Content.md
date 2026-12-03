@@ -2,7 +2,7 @@
 
 **Team Fengwei Fried Rice · Introduction to Artificial Intelligence · Stage 3**
 
-This file contains the module overview and all five chapters in reading order. The separate chapter files are in [`study-guide/`](study-guide/).
+This file contains the module overview and all five chapters in reading order. The separate chapter files are in `Chapter-01` to `Chapter-05`.
 
 ## Contents
 
@@ -96,7 +96,7 @@ This Markdown is the shared, checked source for the team's three learning resour
 - **PPT slides**: for classroom teaching, with speaker notes and expected answers.
 - **Video tutorials**: short explanations and demonstrations.
 
-The full resource mapping, showing where each topic is used, is in the Final Submission Report and in [`docs/resource-mapping.md`](../docs/resource-mapping.md).
+The full resource mapping, showing where each topic is used, is in the Final Submission Report and in [`resource-mapping.md`](../resource-mapping.md).
 
 ---
 
@@ -485,15 +485,15 @@ By the end of this section you should be able to:
 - **GPU (Graphics Processing Unit):** thousands of simpler cores that do the same operation on many data items at once. Originally built to draw graphics, it turned out to be ideal for neural networks, because drawing millions of pixels and multiplying large matrices are both "same operation, lots of data" problems.
 - **TPU (Tensor Processing Unit):** a chip designed by Google specifically for tensor (multi-dimensional array) arithmetic, built around a grid of multiply-accumulate units.
 
-![An Intel Core i7-6700K desktop CPU seen from the top: a silver metal lid on a green circuit board](study-guide/assets/chapter-01/photos/cpu-intel-core-i7-6700k.jpg)
+![An Intel Core i7-6700K desktop CPU seen from the top: a silver metal lid on a green circuit board](assets/chapter-01/photos/cpu-intel-core-i7-6700k.jpg)
 
 **Photo 2.1a — CPU.** An Intel Core i7-6700K desktop processor. Under the metal lid are a few large, flexible cores, each good at complicated step-by-step work. *Photo: Eric Gaba (Sting), CC BY-SA 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:Intel_CPU_Core_i7_6700K_Skylake_top.jpg)).*
 
-![An MSI GeForce RTX 3070 graphics card with three cooling fans](study-guide/assets/chapter-01/photos/gpu-msi-geforce-rtx-3070.jpg)
+![An MSI GeForce RTX 3070 graphics card with three cooling fans](assets/chapter-01/photos/gpu-msi-geforce-rtx-3070.jpg)
 
 **Photo 2.1b — GPU.** An NVIDIA GeForce RTX 3070 graphics card. The fans cool thousands of small parallel cores that apply the same operation to many numbers at once. *Photo: TheStriker, CC BY 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:MSI_GeForce_RTX_3070_VENTUS_3X_OC.jpg)).*
 
-![A Google Cloud TPU v3 board with four chips under copper cold plates connected by water-cooling tubes](study-guide/assets/chapter-01/photos/tpu-v3-board.jpg)
+![A Google Cloud TPU v3 board with four chips under copper cold plates connected by water-cooling tubes](assets/chapter-01/photos/tpu-v3-board.jpg)
 
 **Photo 2.1c — TPU.** A Google Cloud TPU v3 board. The four chips sit under water-cooled plates; each contains the matrix-multiply units (systolic arrays) explained in Section 2.4. *Photo: Zinskauf, CC BY-SA 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:Tensor_Processing_Unit_3.0.jpg)).*
 
@@ -648,7 +648,7 @@ flowchart LR
 
 A phone cannot carry a 300-watt accelerator. An NPU applies the same ideas as a TPU (a grid of MAC units, low-precision numbers, on-chip memory) but scaled down to run in a few watts inside a **system-on-a-chip (SoC)**, which puts the CPU, GPU, NPU, memory controllers and other blocks on a single piece of silicon.
 
-![Close-up of the Apple A14 Bionic chip package with the Apple logo](study-guide/assets/chapter-01/photos/npu-apple-a14.jpg)
+![Close-up of the Apple A14 Bionic chip package with the Apple logo](assets/chapter-01/photos/npu-apple-a14.jpg)
 
 **Photo 2.6 — An NPU inside a phone chip.** The Apple A14 Bionic. Its Neural Engine (an NPU) shares one small package with the CPU and GPU, which is why NPUs must be small and power-efficient. *Photo: Henriok, CC0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:Apple_A14.jpg)).*
 
@@ -1000,11 +1000,11 @@ By the end of this section you should be able to:
 
 Computers have several kinds of memory. Fast memory is small and expensive; large memory is slow and cheap. The arrangement from fastest to slowest is called the **memory hierarchy**.
 
-![A red DDR4 RAM memory module](study-guide/assets/chapter-01/photos/ram-ddr4-module.jpg)
+![A red DDR4 RAM memory module](assets/chapter-01/photos/ram-ddr4-module.jpg)
 
 **Photo 4.1 — DRAM.** A DDR4 main-memory module. It holds gigabytes, far more than on-chip SRAM, but every trip to it costs much more time and energy (Section 4.2). *Photo: ElooKoN, CC BY-SA 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:RAM_Module_(SDRAM-DDR4).jpg)).*
  
-![Pyramid diagram of the memory hierarchy: registers at the top, then on-chip SRAM, HBM/GDDR, main memory (DRAM), flash/SSD and network storage at the bottom](study-guide/assets/chapter-01/Memory%20Hierarchy.png)
+![Pyramid diagram of the memory hierarchy: registers at the top, then on-chip SRAM, HBM/GDDR, main memory (DRAM), flash/SSD and network storage at the bottom](assets/chapter-01/Memory%20Hierarchy.png)
 
 **Figure 4.1.** The memory hierarchy: faster, smaller and costlier per byte at the top; slower, larger and cheaper at the bottom. *Source: team's own diagram.*
 #### Terms
@@ -1244,7 +1244,7 @@ flowchart LR
 
 # Section 5: Case Study — Apple Neural Engine (On-Device AI)
 
-![Apple A17 Pro chip layout with the 16-core Neural Engine highlighted](study-guide/assets/chapter-01/CS-01.png)
+![Apple A17 Pro chip layout with the 16-core Neural Engine highlighted](assets/chapter-01/CS-01.png)
 
 **Figure 5.1.** Apple A17 Pro chip layout with the 16-core Neural Engine highlighted. *Source: Apple Inc. (2023), A17 Pro product presentation; reproduced for teaching purposes only.*
 
@@ -1267,7 +1267,7 @@ By the end of this section, you should be able to:
 
 **Figure 5.1.** The Neural Engine sits inside an Apple system-on-a-chip alongside the CPU, GPU and shared memory. *Source: Apple Inc. (2024), Apple Platform Security guide; diagram adapted by the author.*
 
-![The logic board of an iPhone 8 beside a centimetre ruler, with the A11 Bionic chip in the middle](study-guide/assets/chapter-01/photos/iphone8-a11-logic-board.jpg)
+![The logic board of an iPhone 8 beside a centimetre ruler, with the A11 Bionic chip in the middle](assets/chapter-01/photos/iphone8-a11-logic-board.jpg)
 
 **Photo 5.1 — Where the Neural Engine lives.** The main board of an iPhone 8, about 9 cm long. The A11 Bionic on this board was the first Apple chip with a Neural Engine (2017). *Photo: Sonic8400, CC BY-SA 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:A11_APL1W72_iPhone8_mlb_820-00872-A.jpg)).*
 
@@ -1340,7 +1340,7 @@ flowchart LR
 
 ## 5.3 Connection between training and inference
 
-![Two boxes, Training and Inference, with the Face ID example: train model, deploy to iPhone, recognise face](study-guide/assets/chapter-01/CS-02.png)
+![Two boxes, Training and Inference, with the Face ID example: train model, deploy to iPhone, recognise face](assets/chapter-01/CS-02.png)
 
 Training and inference are two important stages of AI processing (Section 1.5).
 
@@ -1363,7 +1363,7 @@ This shows how specialised AI hardware supports the practical use of trained AI 
 
 ## 5.4 Real-life application: Face ID
 
-![Top edge of an iPhone with labels for the infrared camera, flood illuminator and dot projector used by Face ID](study-guide/assets/chapter-01/CS-03.png)
+![Top edge of an iPhone with labels for the infrared camera, flood illuminator and dot projector used by Face ID](assets/chapter-01/CS-03.png)
 
 **Figure 5.4.** An iPhone using the TrueDepth camera for Face ID. *Source: Apple Inc. (2024), Face ID and privacy documentation; photograph reproduced by the author for teaching purposes only.*
 
@@ -2186,7 +2186,7 @@ By the end of this section you should be able to:
 
 The US National Institute of Standards and Technology (NIST) defines **cloud computing** as a model for on-demand network access to a shared pool of configurable computing resources, and lists five essential characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service (Mell & Grance, 2011).
 
-![Rows of server racks with blue lights inside a data centre](study-guide/assets/chapter-02/photos/data-centre-balticservers.jpg)
+![Rows of server racks with blue lights inside a data centre](assets/chapter-02/photos/data-centre-balticservers.jpg)
 
 **Photo 3.1 — The cloud is a building.** Server racks in a data centre. Cloud computing means renting machines like these, far from the user, which is where the network delay of Section 4 comes from. *Photo: BalticServers.com, CC BY-SA 3.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg)).*
 
@@ -2613,7 +2613,7 @@ By the end of this section, you should be able to:
 
 **Cloud-based AI service.** A *cloud-based AI service* is a model hosted in a data centre and offered over the network: a translation API, a speech recognition service, an image classifier or a chatbot. Developers and apps send requests and receive results, as in the running example. The provider handles the hardware (Module 01) and scaling (Section 4); the user needs only a connection.
 
-![A 5G mobile antenna mast on a rooftop against a blue sky](study-guide/assets/chapter-02/photos/5g-antennas-munich.jpg)
+![A 5G mobile antenna mast on a rooftop against a blue sky](assets/chapter-02/photos/5g-antennas-munich.jpg)
 
 **Photo 5.1 — A 5G base station.** 5G antennas on a rooftop in Munich: the first network hop of the request traced in Section 5.2. *Photo: Yumikember, CC BY-SA 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:Antennes_5G_o2_Munich.jpg)).*
 
@@ -3774,7 +3774,7 @@ By the end of this section, you should be able to:
 
 Four-legged ("quadruped") robots, often called **robot dogs**, are used for inspection, research and exploration. Walking is hard to program by hand: the robot is unstable, the ground varies, contact with the floor is brief and violent, and small errors can cause a fall. Traditionally, engineers designed controllers from models of the robot's physics. Over the last decade, researchers have shown that policies *learned* by reinforcement learning can walk, run, recover from falls and cross rough ground on real quadrupeds (Hwangbo et al., 2019; Lee et al., 2020).
 
-![The ANYmal four-legged robot standing outdoors](study-guide/assets/chapter-03/photos/anymal-robot-dog.jpg)
+![The ANYmal four-legged robot standing outdoors](assets/chapter-03/photos/anymal-robot-dog.jpg)
 
 **Photo 5.1 — A real robot dog.** ANYmal, a quadruped robot whose walking controllers are trained with reinforcement learning in simulation (Section 5.4) before running on the real machine. *Photo: Auledas, CC BY-SA 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:ANYmal_ARCHE_2019_1.jpg)).*
 
@@ -4294,7 +4294,7 @@ This module concentrates on three exteroceptive sensors (camera, LiDAR, ultrason
 
 A **camera** is a passive sensor. A lens focuses light onto an image sensor, a grid of light-sensitive cells (pixels). Each pixel measures how much light reached it, and a colour filter pattern gives red, green and blue values.
 
-![A small forward-facing camera built into the front badge area of a car](study-guide/assets/chapter-04/photos/car-front-camera.jpg)
+![A small forward-facing camera built into the front badge area of a car](assets/chapter-04/photos/car-front-camera.jpg)
 
 **Photo 1.2 — A car camera.** A front camera on a Renault. Cameras are cheap and see colour and text, but do not measure distance directly. *Photo: Boevaya mashina, CC BY-SA 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:Renault_front_camera.jpg)).*
 
@@ -4357,7 +4357,7 @@ flowchart LR
 distance = (c × t) / 2        (divide by 2 because the pulse goes out and back)
 ```
 
-![A spinning Velodyne LiDAR unit mounted on top of a vehicle](study-guide/assets/chapter-04/photos/velodyne-lidar.jpg)
+![A spinning Velodyne LiDAR unit mounted on top of a vehicle](assets/chapter-04/photos/velodyne-lidar.jpg)
 
 **Photo 1.3 — LiDAR.** A Velodyne high-definition LiDAR. The head spins and fires laser pulses; the time of flight of each pulse gives a distance (Worked example 1.B). *Photo: Steve Jurvetson, CC BY 2.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:Velodyne_High-Def_LIDAR.jpg)).*
 
@@ -4399,7 +4399,7 @@ An **ultrasonic sensor** is an active sensor that emits a short burst of sound a
 distance = (v × t) / 2,   where v ≈ 343 m/s in air at 20 °C
 ```
 
-![A round ultrasonic parking sensor set into a car bumper next to the wheel](study-guide/assets/chapter-04/photos/parking-sensor-ultrasonic.jpg)
+![A round ultrasonic parking sensor set into a car bumper next to the wheel](assets/chapter-04/photos/parking-sensor-ultrasonic.jpg)
 
 **Photo 1.4 — Ultrasonic sensor.** A parking sensor in a Volkswagen Golf bumper. It sends a sound pulse and times the echo, which works well only at short range (Worked example 1.D). *Photo: Basotxerri, CC BY-SA 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:VW_Golf_VII_-_Parking_sensor_02.jpg)).*
 
@@ -4426,7 +4426,7 @@ flowchart LR
 
 Radar emits radio waves (automotive radar commonly uses the 76–81 GHz band) and measures the echo. Its special strength is velocity: by the **Doppler effect**, a moving object shifts the frequency of the echo, so radar measures speed directly, and it keeps working in rain, fog and darkness. Its weakness is coarse angular resolution, so it struggles to separate nearby objects or identify shapes.
 
-![A hand holding a small automotive radar circuit board](study-guide/assets/chapter-04/photos/radar-60ghz-4d.jpg)
+![A hand holding a small automotive radar circuit board](assets/chapter-04/photos/radar-60ghz-4d.jpg)
 
 **Photo 1.5 — Radar.** An automotive-grade 60 GHz 4D imaging radar board. Radar measures distance and speed directly and keeps working in rain and fog. *Photo: Amyreed444, CC BY-SA 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:An_automotive-grade_60GHz_4D_imaging_radar_sensor..jpg)).*
 
@@ -5368,7 +5368,7 @@ Table 5.1. Timeline of Tesla's sensor and computing changes. Sources: Tesla Supp
 
 Current Tesla cars use **eight external cameras** giving 360° coverage, with no radar, no LiDAR and no ultrasonic sensors (in markets where Tesla Vision is fully deployed). In Tesla's earlier public descriptions of the layout, three cameras look forward with different lenses (wide, main, narrow; the narrow one for long range, with a maximum range quoted as about 250 m), two look forward and sideways from the B-pillars, two look backward and sideways from the front fenders, and one looks to the rear. Camera resolution is reported to have risen from about 1.2 megapixels (HW3) to about 5 megapixels (HW4).
 
-![A white Tesla Model 3 car on display](study-guide/assets/chapter-04/photos/tesla-model-3.jpg)
+![A white Tesla Model 3 car on display](assets/chapter-04/photos/tesla-model-3.jpg)
 
 **Photo 5.2 — The case-study car.** A 2023 Tesla Model 3, the kind of car whose camera-based sensor suite this section describes. *Photo: Alexander-93, CC BY-SA 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Auto_Zuerich_2023_1X7A1313.jpg)).*
 
@@ -6352,7 +6352,7 @@ The pattern is the one from Section 4: each generation moved attention from *the
 
 Using the TPU v4 description in Jouppi et al. (2023) as a concrete example:
 
-![A Google TPU v4 board with four chips connected by coloured cables](study-guide/assets/chapter-05/photos/tpu-v4-pod.jpg)
+![A Google TPU v4 board with four chips connected by coloured cables](assets/chapter-05/photos/tpu-v4-pod.jpg)
 
 **Photo 5.2 — From chip to pod.** A TPU v4 board with four chips. Boards like this are joined by the interconnect of Section 5.3 to form a pod. *Photo: Norman P. Jouppi et al., CC BY 4.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:TPU_v4.png)).*
 
@@ -6612,4 +6612,3 @@ The lesson of the TPU case study is that **AI performance is a property of syste
 All real-world photos in this module come from Wikimedia Commons under free licences (CC BY, CC BY-SA or CC0). They are the same photos used in the Final Study Guide (see `Main/study-guide/Stage3-Final/Photo_Credits.txt`).
 
 - *TPU v4.png*. Norman P. Jouppi et al., CC BY 4.0. <https://commons.wikimedia.org/wiki/File:TPU_v4.png> (file: `assets/photos/tpu-v4-pod.jpg`)
-
